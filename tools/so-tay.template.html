@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đọc sổ tay trực tuyến - Hành Trang Trưởng Thành</title>
+<meta name="description" content="Bản trực tuyến Sổ tay kỹ năng Hành Trang Trưởng Thành: 4 chặng, 13 mục và phụ lục danh bạ khẩn cấp cho các em Làng trẻ em SOS TP.HCM.">
+<meta property="og:title" content="Sổ tay Hành Trang Trưởng Thành">
+<meta property="og:image" content="https://www.hanhtrangtruongthanh.vn/so-tay/img/bia-nho.webp">
+<meta name="theme-color" content="#1B2A4A">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Phudu:wght@800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua, tới nội dung</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="assets/logo.svg" alt="Hành Trang Trưởng Thành" width="166" height="52"></a>
+    <button class="menu-btn" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="#1B2A4A" stroke-width="2.5" stroke-linecap="round"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Menu chính">
+      <a href="index.html">Trang chủ</a>
+      <a href="so-tay.html" class="active">Sổ tay</a>
+      <a href="index.html#tai-nguyen">Tài nguyên</a>
+      <a href="so-tay.html#muc-14">Danh bạ khẩn cấp</a>
+      <a href="index.html#nhom">Nhóm thực hiện</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="reader-hero">
+  <div class="wrap">
+    <div class="eb">Bản trực tuyến · Cập nhật đến 11/2026</div>
+    <h1 class="h">Sổ tay Hành trang trưởng thành</h1>
+    <p class="lead">Không cần đọc theo thứ tự. Cần gì, mở mục đó. Mỗi trang có nút "Xem dạng chữ" để đọc dễ hơn trên điện thoại.</p>
+    <div class="btns">
+      <a class="btn btn-dark" href="so-tay/So-tay-Hanh-Trang-Truong-Thanh.pdf" download>Tải PDF (7 MB)</a>
+      <a class="btn btn-line" href="#muc-14">Danh bạ khẩn cấp</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap reader">
+  <aside class="toc" id="muc-luc" aria-label="Mục lục sổ tay">
+    <div class="toc-title">Hành trình của em</div>
+    <ul>
+{{TOC}}
+    </ul>
+  </aside>
+  <div class="reader-body">
+{{BODY}}
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="brand">
+      <img src="assets/logo-white.svg" alt="Hành Trang Trưởng Thành" width="178" height="56">
+      <p>Sổ tay Hành Trang Trưởng Thành thuộc dự án cộng đồng của nhóm TH Truelove, gồm 6 thành viên là học viên Khóa 9 của IPL Scholarship.</p>
+    </div>
+    <div class="fcol"><b>Khám phá</b><a href="index.html">Trang chủ</a><a href="so-tay.html">Đọc sổ tay</a><a href="index.html#tai-nguyen">Tài nguyên</a></div>
+    <div class="fcol"><b>Cần giúp ngay</b><a href="tel:113">113 · Công an</a><a href="tel:115">115 · Cấp cứu</a><a href="tel:111">111 · Bảo vệ trẻ em</a></div>
+  </div>
+  <div class="fine"><div class="wrap">Thông tin cập nhật đến 11/2026. Luật và số điện thoại có thể thay đổi.</div></div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

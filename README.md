@@ -8,4 +8,5 @@ Website của dự án cộng đồng Hành Trang Trưởng Thành (nhóm TH Tru
 
 Website chạy trên GitHub Pages. Mỗi lần sửa file trên nhánh `main`, trang tự cập nhật sau vài phút.
 
-Chỗ cần điền khi có nội dung thật: ảnh (các ô ghi trong ngoặc vuông), link Google Forms, link tải PDF trên Google Drive, video YouTube, email và Facebook của nhóm.
+- Bản đọc trực tuyến: `so-tay.html`, tạo lại bằng `python3 tools/build_so_tay.py` khi có PDF mới (ảnh trang ở `so-tay/img/`).
+- File PDF tải về: `so-tay/So-tay-Hanh-Trang-Truong-Thanh.pdf`.
